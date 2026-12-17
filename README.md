@@ -1,15 +1,15 @@
 <div align="center">
   <img src="public/gleam.svg" alt="Gleam Logo" width="120" />
+  <h1>Gleam</h1>
+</div>
 
-<h1 align="center">Gleam</h1>
+<p><strong>Find what you mean, not just what matches.</strong></p>
 
-<p align="center"><strong>Find what you mean, not just what matches.</strong></p>
-
-<p align="center">
+<p>
   Search the meaning of a thought across webpages and documents—even when you cannot remember the exact words.
 </p>
 
-<p align="center">
+<p>
   <img alt="React 19" src="https://img.shields.io/badge/React-19-149eca?logo=react&logoColor=white" />
   <img alt="Vite 6" src="https://img.shields.io/badge/Vite-6-646CFF?logo=vite&logoColor=white" />
   <img alt="Chrome Extension Manifest V3" src="https://img.shields.io/badge/Chrome_Extension-Manifest_V3-4285F4?logo=googlechrome&logoColor=white" />
