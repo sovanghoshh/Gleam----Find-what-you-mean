@@ -4,9 +4,9 @@
 <p><strong>Find what you mean, not just what matches.</strong></p>
 
 <p>
-  Search the meaning of a thought across webpages and documents—even when you cannot remember the exact words.
+  Search the meaning of a thought across webpages — even when you cannot remember the exact words.
 </p>
-</div>
+
 <p>
   <img alt="React 19" src="https://img.shields.io/badge/React-19-149eca?logo=react&logoColor=white" />
   <img alt="Vite 6" src="https://img.shields.io/badge/Vite-6-646CFF?logo=vite&logoColor=white" />
@@ -14,16 +14,16 @@
   <img alt="Gemini 2.5 Flash" src="https://img.shields.io/badge/Google_Gemini-2.5_Flash-8E75B2?logo=googlegemini&logoColor=white" />
   <img alt="Node.js 22.12 or newer" src="https://img.shields.io/badge/Node.js-22.12%2B-339933?logo=nodedotjs&logoColor=white" />
 </p>
-
+</div>
 ---
 
-## The problem Gleam solves
+## The Problem
 
 People often remember an idea, condition, or consequence without remembering the words used to express it. Traditional find-in-page search depends on exact keywords. On a long article or policy page, a missed synonym can mean repeated searching—or missing the passage altogether.
 
 Gleam lets people search with the meaning they remember. It ranks relevant passages, highlights the sentence that best supports each match, and keeps the original source in view. The model evaluates supplied text; it does not generate an answer in place of the source.
 
-## What you can do with Gleam
+## What you can do with Gleam !
 
 - **Search by meaning.** Ask a question or describe a half-remembered detail in natural language.
 - **Find evidence in context.** Review ranked source passages and see the selected sentence highlighted in the original page or document.
@@ -31,14 +31,14 @@ Gleam lets people search with the meaning they remember. It ranks relevant passa
 - **Explore your own material.** Use the React app's example library or paste text you want to search.
 - **Keep the model focused.** Gleam sends bounded passages for relevance evaluation, then maps the chosen sentence back to its source text.
 
-## How a search works
+## How a search works ?
 
 1. **Capture text.** The extension collects readable page passages after you open Gleam. In the web app, passages come from the selected example or text you provide.
 2. **Send a focused request.** Gleam sends the query and passages to the configured Gleam backend. The backend validates the request and keeps the Gemini API key server-side.
 3. **Rank source passages.** Gemini 2.5 Flash evaluates each passage for semantic relevance and selects its strongest supporting sentence.
 4. **Return to the source.** Gleam maps the selection to the original text, orders the matches by relevance, and highlights the sentence for review.
 
-### System architecture
+### System Architecture
 
 ```mermaid
 flowchart LR
