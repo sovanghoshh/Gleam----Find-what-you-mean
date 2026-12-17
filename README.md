@@ -1,6 +1,5 @@
-<p align="center">
-  <img src="public/favicon.svg" width="68" height="68" alt="Gleam logo mark" />
-</p>
+<div align="center">
+  <img src="public/gleam.svg" alt="Gleam Logo" width="120" />
 
 <h1 align="center">Gleam</h1>
 
