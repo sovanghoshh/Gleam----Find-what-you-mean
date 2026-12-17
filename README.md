@@ -18,7 +18,7 @@
 
 ## The Problem
 
-People often remember an idea, condition, or consequence without remembering the words used to express it. Traditional find-in-page search depends on exact keywords. On a long article or policy page, a missed synonym can mean repeated searching—or missing the passage altogether.
+People often remember an idea, condition, or consequence without remembering the words used to express it. Traditional find-in-page search depends on exact keywords. On a long article or policy page, a missed synonym can mean repeated searching — or missing the passage altogether.
 
 Gleam lets people search with the meaning they remember. It ranks relevant passages, highlights the sentence that best supports each match, and keeps the original source in view. The model evaluates supplied text; it does not generate an answer in place of the source.
 
@@ -32,10 +32,10 @@ Gleam lets people search with the meaning they remember. It ranks relevant passa
 
 ## How a search works ?
 
-1. **Capture text.** The extension collects readable page passages after you open Gleam. In the web app, passages come from the selected example or text you provide.
-2. **Send a focused request.** Gleam sends the query and passages to the configured Gleam backend. The backend validates the request and keeps the Gemini API key server-side.
-3. **Rank source passages.** Gemini 2.5 Flash evaluates each passage for semantic relevance and selects its strongest supporting sentence.
-4. **Return to the source.** Gleam maps the selection to the original text, orders the matches by relevance, and highlights the sentence for review.
+1. **Capture text:** The extension collects readable page passages after you open Gleam. In the web app, passages come from the selected example or text you provide.
+2. **Send a focused request:** Gleam sends the query and passages to the configured Gleam backend. The backend validates the request and keeps the Gemini API key server-side.
+3. **Rank source passages:** Gemini 2.5 Flash evaluates each passage for semantic relevance and selects its strongest supporting sentence.
+4. **Return to the source:** Gleam maps the selection to the original text, orders the matches by relevance, and highlights the sentence for review.
 
 ### System Architecture
 
@@ -66,7 +66,7 @@ flowchart LR
 
 The Gemini key stays in the backend environment. It is not sent to either client. The React app and extension use the same search endpoint and response format.
 
-### Search request sequence
+### Search Request Sequence
 
 ```mermaid
 sequenceDiagram
@@ -168,7 +168,7 @@ A shared public service needs user authentication, rate limits, quotas, and a bi
 - **Exact source mapping:** Sentence ranges are mapped back to the original page text, including text split across inline elements and Unicode content.
 - **Explicit package contents:** The extension packager uses an allowlist so local settings, backend code, and credentials are not included in the extension download.
 
-## Data handling and current limits
+## Data Handling and Current Limits
 
 A search sends **the query and captured page passages** to the configured backend, then to Google's Gemini API. Use Gleam only with text you are comfortable sending to those services. The backend does not intentionally persist or log page text; hosting and model-provider policies still apply.
 
