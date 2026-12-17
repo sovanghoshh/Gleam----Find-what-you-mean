@@ -1,7 +1,7 @@
 <div align="center">
   <img src="public/gleam.svg" alt="Gleam Logo" width="120" />
 
-<p><strong>## Find what you mean, not just what matches.</strong></p>
+<p><strong>Find what you mean, not just what matches.</strong></p>
 
 <p>
   Search the meaning of a thought across webpages — even when you cannot remember the exact words.
