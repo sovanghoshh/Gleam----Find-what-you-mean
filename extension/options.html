@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Gleam settings</title>
+    <link rel="stylesheet" href="options.css" />
+  </head>
+  <body>
+    <main>
+      <div class="brand">
+        <img src="icons/gleam-logo.svg" alt="Gleam" width="112" height="112" />
+      </div>
+      <h1>Discover what you remember.<br /><em>On your own pages.</em></h1>
+      <p>
+        Start <code>npm run dev</code> from the Gleam project folder, then
+        connect to <code>http://127.0.0.1:4199</code>. Add your Gemini API key
+        to the project’s <code>.env</code> file. Leave the access token blank
+        for local use.
+      </p>
+      <form id="settings">
+        <label
+          >GLEAM SERVER URL<input
+            id="server"
+            type="url"
+            required
+            placeholder="http://127.0.0.1:4199" /></label
+        ><label
+          >SERVER ACCESS TOKEN <span>(optional)</span
+          ><input
+            id="token"
+            type="password"
+            autocomplete="off"
+            placeholder="Only for a protected deployment" /></label
+        ><button>Save connection ↗</button>
+        <p id="status" role="status"></p>
+      </form>
+      <hr />
+      <p>
+        Click the Gleam toolbar icon on a webpage, or press
+        <strong>⌘⇧F</strong> on Mac / <strong>Ctrl+Shift+F</strong> elsewhere.
+      </p>
+      <small
+        >Search sends the page's readable passages and your query to your
+        server, then to Gemini for contextual relevance evaluation. Chrome system pages and
+        built-in PDF viewers are not supported. For selectable PDF text, copy it
+        into the React app using “Bring your own text”.</small
+      >
+    </main>
+    <script src="options.js"></script>
+  </body>
+</html>
