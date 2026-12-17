@@ -15,7 +15,6 @@
   <img alt="Node.js 22.12 or newer" src="https://img.shields.io/badge/Node.js-22.12%2B-339933?logo=nodedotjs&logoColor=white" />
 </p>
 </div>
----
 
 ## The Problem
 
@@ -25,11 +24,11 @@ Gleam lets people search with the meaning they remember. It ranks relevant passa
 
 ## What you can do with Gleam !
 
-- **Search by meaning.** Ask a question or describe a half-remembered detail in natural language.
-- **Find evidence in context.** Review ranked source passages and see the selected sentence highlighted in the original page or document.
-- **Stay on the webpage.** Use the Chrome extension to search readable text on the page you are viewing.
-- **Explore your own material.** Use the React app's example library or paste text you want to search.
-- **Keep the model focused.** Gleam sends bounded passages for relevance evaluation, then maps the chosen sentence back to its source text.
+- **Search by meaning:** Ask a question or describe a half-remembered detail in natural language.
+- **Find evidence in context:** Review ranked source passages and see the selected sentence highlighted in the original page or document.
+- **Stay on the webpage:** Use the Chrome extension to search readable text on the page you are viewing.
+- **Explore your own material:** Use the React app's example library or paste text you want to search.
+- **Keep the model focused:** Gleam sends bounded passages for relevance evaluation, then maps the chosen sentence back to its source text.
 
 ## How a search works ?
 
